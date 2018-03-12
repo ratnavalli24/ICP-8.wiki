@@ -47,7 +47,7 @@ The obtained output is as follows :
 
 **SOURCE CODE :** 
 
-https://github.com/SindhujaThoutula/ICP---8/tree/master/Source
+https://github.com/ratnavalli24/ICP-8/tree/master/Source
 
 **REFERENCES :**
 
